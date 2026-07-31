@@ -455,11 +455,3 @@ The existing project includes Karma and Jasmine. Future tests could cover:
 This repository is an educational and portfolio project. The current version is an early Angular foundation and should not be treated as a production-ready CRM system.
 
 Do not use real customer data until authentication, authorization, secure backend storage and appropriate data-protection measures have been implemented.
-
----
-
-## Author
-
-**Ebubekir Elicora**
-
-[GitHub](https://github.com/EbubekirElicora) · [Portfolio](https://ebubekir-elicora.de/) · [LinkedIn](https://www.linkedin.com/in/ebubekir-eli%C3%A7ora-a27b47392/)
